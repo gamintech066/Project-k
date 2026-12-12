@@ -1,5 +1,5 @@
 #define MyAppName "Project K"
-#define MyAppVersion "0.2.0"
+#define MyAppVersion "1.0.0"
 #define MyAppPublisher "Project K"
 #define MyAppExeName "Project K.exe"
 
