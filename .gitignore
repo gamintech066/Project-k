@@ -1,0 +1,22 @@
+# Python / Virtualenv / Cache
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/npm-debug.log*
+
+# Packaged binaries, installer & tools
+dist/
+tools/
+desktop/src-tauri/target/
+
+# Local user data, uploads, exports & logs
+data/
+*.log
+.env
